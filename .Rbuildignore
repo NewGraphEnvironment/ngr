@@ -16,3 +16,5 @@
 ^README\.html$
 ^CITATION\.cff$
 ^\.claude$
+^\.pre-commit-config\.yaml$
+^\.gitleaks\.toml$
